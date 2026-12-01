@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sashabrainless' super cool portfolio</title>
+
+    <link rel="icon" type="image/x-icon" href="images/heart.png">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.3/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="css/main.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="name-container">
+            <h2>Моє портфоліо!! ♥</h2>
+        </div>
+    </header>
+
+    <main>
+        <section class="ui-toolbar" aria-label="Налаштування перегляду галереї">
+            <div class="toolbar-item">
+                <label for="category-filter">Категорія:</label>
+                <select id="category-filter">
+                    <option value="all" selected>Усі роботи</option>
+                    <option value="portraits">Портрети</option>
+                    <option value="sketches">Нариси</option>
+                    <option value="designs">Дизайни</option>
+                </select>
+            </div>
+            <div class="toolbar-item">
+                <label for="card-size-slider">
+                    Розмір картки: <strong id="card-size-label">250</strong>px
+                </label>
+                <div id="card-size-slider" class="size-slider"></div>
+            </div>
+        </section>
+        <div class="section-block" data-category="portraits">
+            <div class="portraits-name-container">
+                <h2>ПОРТРЕТИ</h2>
+            </div>
+            <div class="portraits-container">
+                <figure class="artwork-card" data-title="Noodle in butterfly top, 2023" data-img="images/noodle butterfly.jpg">
+                    <img src="images/noodle butterfly.jpg" alt="Noodle in butterfly top, 2023">
+                    <figcaption>Noodle in butterfly top, 2023</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Noodle with tea, 2023" data-img="images/noodle.jpg">
+                    <img src="images/noodle.jpg" alt="Noodle with tea, 2023">
+                    <figcaption>Noodle with tea, 2023</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Charli xcx, 2024" data-img="images/charli xcx.jpg">
+                    <img src="images/charli xcx.jpg" alt="Charli xcx, 2024">
+                    <figcaption>Charli xcx, 2024</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Jinx, 2024" data-img="images/jinx.jpg">
+                    <img src="images/jinx.jpg" alt="Jinx, 2024">
+                    <figcaption>Jinx, 2024</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Ningguang, 2025" data-img="images/ningguang.jpg">
+                    <img src="images/ningguang.jpg" alt="Ningguang, 2025">
+                    <figcaption>Ningguang, 2025</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Tord, 2025" data-img="images/tord.jpg">
+                    <img src="images/tord.jpg" alt="Tord, 2025">
+                    <figcaption>Tord, 2025</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Night elf, 2026" data-img="images/elf.jpg">
+                    <img src="images/elf.jpg" alt="Night elf, 2026">
+                    <figcaption>Night elf, 2026</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Raiden Shogun, 2026" data-img="images/raiden.jpg">
+                    <img src="images/raiden.jpg" alt="Raiden Shogun, 2026">
+                    <figcaption>Raiden Shogun, 2026</figcaption>
+                </figure>
+            </div>
+        </div>
+        <div class="section-block" data-category="sketches">
+            <div class="sketches-name-container">
+                <h2>НАРИСИ</h2>
+            </div>
+            <div class="sketches-container">
+                <figure class="artwork-card" data-title="Girl, 2023" data-img="images/girl 5.jpg">
+                    <img src="images/girl 5.jpg" alt="Girl, 2023">
+                    <figcaption>Girl, 2023</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Girl 2, 2023" data-img="images/girl 6.jpg">
+                    <img src="images/girl 6.jpg" alt="Girl 2, 2023">
+                    <figcaption>Girl 2, 2023</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Jinx, 2024" data-img="images/jinx no shading.jpg">
+                    <img src="images/jinx no shading.jpg" alt="Jinx, 2024">
+                    <figcaption>Jinx, 2024</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Vampire girl, 2025" data-img="images/girl.jpg">
+                    <img src="images/girl.jpg" alt="Vampire girl, 2025">
+                    <figcaption>Vampire girl, 2025</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Matt, 2025" data-img="images/matt.jpg">
+                    <img src="images/matt.jpg" alt="Matt, 2025">
+                    <figcaption>Matt, 2025</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Girl 3, 2026" data-img="images/girl 3.jpg">
+                    <img src="images/girl 3.jpg" alt="Girl 3, 2026">
+                    <figcaption>Girl 3, 2026</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Girl 4, 2026" data-img="images/girl 4.jpg">
+                    <img src="images/girl 4.jpg" alt="Girl 4, 2026">
+                    <figcaption>Girl 4, 2026</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Blonde girl, 2026" data-img="images/girl 2.jpg">
+                    <img src="images/girl 2.jpg" alt="Blonde girl, 2026">
+                    <figcaption>Blonde girl, 2026</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Noodle, 2026" data-img="images/noodle mountain.jpg">
+                    <img src="images/noodle mountain.jpg" alt="Noodle, 2026">
+                    <figcaption>Noodle, 2026</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Sage, 2026" data-img="images/sage.jpg">
+                    <img src="images/sage.jpg" alt="Sage, 2026">
+                    <figcaption>Sage, 2026</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Twilight Sparkle, 2026" data-img="images/twilight.jpg">
+                    <img src="images/twilight.jpg" alt="Twilight Sparkle, 2026">
+                    <figcaption>Twilight Sparkle, 2026</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Miku Flower Fairy, 2026" data-img="images/miku 2.jpg">
+                    <img src="images/miku 2.jpg" alt="Miku Flower Fairy, 2026">
+                    <figcaption>Miku Flower Fairy, 2026</figcaption>
+                </figure>
+            </div>
+        </div>
+        <div class="section-block" data-category="designs">
+            <div class="designs-name-container">
+                <h2>ДИЗАЙНИ</h2>
+            </div>
+            <div class="designs-container">
+                <figure class="artwork-card" data-title="Tramp stamp tattoo, 2026" data-img="images/tattoo.jpg">
+                    <img src="images/tattoo.jpg" alt="Tramp stamp tattoo, 2026">
+                    <figcaption>Tramp stamp tattoo, 2026</figcaption>
+                </figure>
+                <figure class="artwork-card" data-title="Miku The Rat Queen, 2026" data-img="images/miku.jpg">
+                    <img src="images/miku.jpg" alt="Miku The Rat Queen, 2026">
+                    <figcaption>Miku The Rat Queen, 2026</figcaption>
+                </figure>
+            </div>
+        </div>
+    </main>
+    <div id="artwork-dialog" title="Перегляд роботи" style="display: none;">
+        <img id="dialog-artwork-img" src="" alt="" style="max-width: 100%; height: auto; display: block; margin: 0 auto 10px;">
+        <p id="dialog-artwork-caption" style="margin: 0; text-align: center;"></p>
+    </div>
+    <footer>
+        <div class="socials-name-container">
+            <h3>Мої соціальні мережі</h3>
+        </div>
+        <div class="socials-container">
+            <a href="https://www.instagram.com/sashabrainless/"><img src="images/instagram logo.png" alt="Instagram"></a>
+            <a href="https://x.com/sashabrainless"><img src="images/twitter logo.png" alt="X (Twitter)"></a>
+            <a href="https://www.tumblr.com/blog/sashabrainless"><img src="images/tumblr icon.png" alt="Tumblr"></a>
+            <a href="https://www.tiktok.com/@sashabrainless"><img src="images/tiktok icon.png" alt="TikTok"></a>
+            <a href="https://www.pinterest.com/sashabrainless/"><img src="images/pinterest icon.png" alt="Pinterest"></a>
+        </div>
+    </footer>
+</body>
+</html>
